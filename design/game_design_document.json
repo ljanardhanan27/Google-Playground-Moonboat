@@ -1,0 +1,111 @@
+{
+  "title": "Moonboat",
+  "language": [
+    "en"
+  ],
+  "hook": "Drift where the moonlight goes.",
+  "game_overview": "Guide a delicate paper boat down a winding moonlit river, collecting glowing crescent fragments across four dreamy nocturnal zones.",
+  "artstyle": "watercolor",
+  "genre": "arcade",
+  "winning_condition": "Endless serene journey with no final end; players aim to drift across all four atmospheric zones and surpass their personal best distance and score.",
+  "losing_condition": "All three lantern sparks on the paper boat are extinguished after colliding with river obstacles.",
+  "player_mode": "single_player",
+  "supported_orientations": [
+    "landscape"
+  ],
+  "input_methods": [
+    "touch",
+    "mouse",
+    "keyboard",
+    "dpad"
+  ],
+  "score_options": {
+    "score_type": "points",
+    "score_order": "higher_is_better"
+  },
+  "low_end_device_support": true,
+  "mobile_playable": true,
+  "tv_playable": true,
+  "content_descriptors": [],
+  "controls": [
+    {
+      "input": "A / D or Left / Right Arrows / Gamepad Left / Right / Mouse Drag / Touch: Drag Left or Right",
+      "action": "Gently steer the paper boat horizontally across the winding river with smooth floating inertia."
+    },
+    {
+      "input": "P / Escape / Touch: Tap Pause Icon",
+      "action": "Pause or resume the river journey and access sound toggles."
+    },
+    {
+      "input": "M / Touch: Tap Audio Toggle",
+      "action": "Toggle ambient lullaby music and gentle sound effects independently."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Touch Controls Plan",
+      "content": "Players drag a finger left or right anywhere on the river canvas by default to steer the paper boat with smooth inertial gliding. An optional Left/Right touch-control mode and Low/Normal/High steering sensitivity setting are available in Accessibility for players who prefer dedicated corner steer targets, while keyboard, mouse drag, and gamepad navigation stay active across all devices.",
+      "summary": "Direct play-surface horizontal drag by default, with an optional accessible Left/Right touch-control mode."
+    },
+    {
+      "title": "Design Pillars",
+      "content": "1. Moment of Peace: A tranquil, meditative pastel storybook journey with generous breathing room and gentle failure. 2. Fluid Drifting Feel: Smooth, weightless horizontal inertia, delicate water wakes, and organic steering. 3. Living Nocturnal Journey: Continuous seamless shifts across four poetic environments—Duskwater, Firefly Bend, Starlight Reach, and Dawn Mist. 4. Immediate Clarity: Understandable on sight with zero tutorials, minimal translucent UI, and fair, readable river lanes.",
+      "summary": "Peaceful storybook atmosphere, weightless steering, and effortless flow."
+    },
+    {
+      "title": "Core Loop",
+      "content": "The handmade paper boat travels automatically down an endless winding river. Players steer horizontally to trace arcs of glowing crescent moon fragments while gliding past rounded rocks, floating branches, driftwood, and riverbank reed clusters. Distance continuously builds score while consecutive moon fragments stack a streak multiplier up to 3x and restore lost lantern sparks every 10 fragments (up to 3 max). A typical run lasts 90–150 seconds as river bends, scroll speed, and obstacle density escalate gently without ever feeling frantic. Losing all three lantern sparks softly transitions to the pause-like end screen showing final score, distance, fragments, and locally saved personal best, with instant restart.",
+      "summary": "Float forward, steer smoothly, gather moon fragments, evade obstacles, and drift through evolving zones."
+    },
+    {
+      "title": "Core Mechanics",
+      "content": "1. Automatic Forward Drift & Smooth Pacing: The boat glides briskly forward on a smooth continuous speed curve—an inviting opening (0–15s), livelier current and obstacle rhythm (15–40s), varied sweeping bends and collectible trails (40–75s), and a graceful cruise peak (75s+) that resets cleanly on restart. 2. Wind Rush Currents: Glowing pastel wind ribbons occasionally appear along navigable river lanes; steering into them automatically triggers a 2.5-second smooth forward speed surge, luminous wake, golden particles, and rising wind chime with fair exit clearance. 3. Responsive Fluid Steering: Agile horizontal acceleration, crisp direction reversals, and gentle water damping preserve smooth floating inertia and natural banking tilt across keyboard, mouse, touch drag, and gamepad. 4. Riverbank Soft Boundaries & Hazards: The winding river flows through sweeping curves, gentle S-bends, open basins, and comfortably navigable passages (55–70% viewport width). Glowing crescent trails build up to a 3x streak and restore 1 lost lantern spark every 10 fragments (up to 3); obstacle bumps extinguish 1 spark, reset streak, play a soft splash, and grant ~1.0 second of protective shimmer.",
+      "summary": "Brisk flowing drift, Wind Rush currents, responsive steering, crescent trails, and lantern-spark health."
+    },
+    {
+      "title": "Movement & Scrolling Alignment",
+      "content": "Scrolling Axis: Vertical (environment scrolls smoothly downward from top to bottom while the boat travels upward/forward). Asset Orientation Baseline: True 90-degree orthogonal top-down camera; the paper boat faces UP (12 o'clock) with subtle banking rotation proportional to horizontal velocity, and river driftwood/branches orient horizontally across the current. Movement Physics Dynamics: Continuous horizontal velocity with gentle acceleration, soft water damping, capped max lateral speed, subtle vertical bobbing, and smooth bank-edge clamping. Camera Behavior: Fixed vertical boat anchor at 70–75% down the viewport so players have ample forward sightlines along the winding channel.",
+      "summary": "Vertical top-down scrolling with upward-facing boat alignment and smooth inertial steering."
+    },
+    {
+      "title": "Visual Hierarchy & Layering",
+      "content": "Full Canvas Utilization: The illustrated river world spans 100% of the canvas width and height with organic lush banks, willow silhouettes, and soft reflections framing the winding 55–70% navigable river channel—never black sidebars or rigid boxes. Palette Foundation: Midnight lavender (#292746), twilight purple (#49436F), mist lavender (#B8A9D9), powder blue (#B8D5E9), soft blush pink (#EBC0D1), peach cream (#F4D3BE), moon gold (#F2D68F), soft ivory (#F8F3EA), and deep muted teal (#526D79); zero pure black or harsh neon. Three Parallax Layers: Background layer (slow-drifting giant moon reflection, clouds, distant stars, muted hills), Middle layer (organic riverbanks, reeds, willow boughs, glowing fireflies, lily pads with blossoms, decorative islets), Foreground layer (flowing water ripples, soft moonlit shimmer, drifting petals, obstacles, glowing moon fragments, and the ivory paper boat with its warm golden lantern and trailing wake). Obstacle Affordance: Rocks, branches, driftwood, and edge reeds feature clear silhouette contrast and delicate pale water-foam rings around their base so hazards are instantly distinguishable from open water.",
+      "summary": "Watercolor storybook palette across three parallax layers spanning the full canvas."
+    },
+    {
+      "title": "Environment Progression",
+      "content": "In-Run Zones: Zone 1 — Duskwater (0m+): Lavender and peach sky reflections, soft pink clouds, distant willows, and warm lantern glow. Zone 2 — Firefly Bend (350m+): Powder blue and pastel mint accents, reeds, lily pads, and abundant fireflies. Zone 3 — Starlight Reach (800m+): Deeper twilight indigo, bright starry reflections, and floating star-motes. Zone 4 — Dawn Mist (1350m+): Soft peach cream, pale gold, and translucent river mist before gently cycling. Persistent Destination Discoveries (Lifetime Distance): Accumulating distance across runs discovers First Light (500m), Firefly Garden (1,500m), Starlight Cove (3,500m), and Moonlit Falls (7,000m), layering new lightweight watercolor atmospheric accents onto the river without removing any existing zones.",
+      "summary": "Four seamless nocturnal zones enriched by four lifetime-distance destination discoveries."
+    },
+    {
+      "title": "Entities & Obstacles",
+      "content": "Player — The Paper Boat: Delicate folded ivory-white paper hull with subtle blush-lavender interior fold, warm golden lantern orb, soft under-hull reflection, gentle bobbing, banking tilt, and twin water wake trails. Collectibles — Moon Fragments: Pulsing golden-white crescent shards arranged in inviting arcs with tiny sparkle particles. Obstacles (4 Types): 1. Rounded dark river rocks with water-foam halos. 2. Slender floating willow branches. 3. Weathered horizontal driftwood logs. 4. Occasional riverbank reed clusters hugging curves. All spawns are validated against river center/width to guarantee a wide, navigable path.",
+      "summary": "Handmade ivory paper boat, glowing moon fragments, and four fair river hazards."
+    },
+    {
+      "title": "Fairness Tools",
+      "content": "1. Navigable Corridor Guarantee: Procedural spawning always leaves a wide unobstructed channel (at least 3x boat width) and spaces obstacles vertically by reaction distance. 2. Sightline Framing: Anchoring the boat at 70–75% screen height gives clear preview of upcoming bends and hazards. 3. Post-Hit Grace: ~1 second of soft translucent shimmer prevents multi-hit collisions. 4. Spark Restoration: Collecting 10 moon fragments restores a dimmed lantern spark, rewarding calm recovery.",
+      "summary": "Guaranteed navigable river corridors, generous sightlines, and gentle recovery."
+    },
+    {
+      "title": "Juice & Game Feel",
+      "content": "1. Anticipation/Input Juice: Boat leans smoothly into turns with angled V-shaped water wake ripples, gentle bow bobbing, and soft riverbank water shimmer when gliding close to shore. 2. State Change Juice: Smooth crossfaded watercolor sky/water palettes between zones, soft pulsing lantern glow when approaching a spark restore, and gentle streak aura around the boat at 2x–3x streaks. 3. Impact/Resolution Juice: Collecting fragments emits a delicate bell chime, golden crescent sparkle burst, and warm lantern bloom; obstacle bumps trigger a gentle splash sound, soft ripple ring, brief lantern flicker, and mild non-jarring nudge.",
+      "summary": "Subtle painterly feedback across steering anticipation, zone transitions, and collection."
+    },
+    {
+      "title": "Audio & Music Direction",
+      "content": "Original ambient nighttime lullaby around 70 BPM built with warm felt piano, celesta/music-box notes, gentle harp plucks, and ambient pads—strictly instrumental with zero harsh percussion or vocals. Web Audio API synthesizes delicate layered effects: soft bell chimes ascending with collection streak, gentle water splash on bump, warm harmonic chord on lantern spark restoration, soft swoosh on run start, peaceful cadence on run end, and subtle button tones. Separate Music and SFX toggles are accessible in both HUD/Settings and Pause screens, with audio unlocking strictly after first user gesture.",
+      "summary": "Serene 65–75 BPM lullaby soundtrack and delicate original Web Audio sound effects."
+    },
+    {
+      "title": "UI, Screens & Accessibility",
+      "content": "Typography: Whimsical serif title paired with clean rounded sans-serif UI text in warm ivory with translucent twilight surfaces. Screens: 1. Title Screen: Live animated moonlit river with floating paper boat, 'MOONBOAT', tagline 'Drift where the moonlight goes.', prominent 'Start Journey' button, brief control hint, and compact buttons for 'Moon Journal', 'Boats' boutique, and 'Settings'. 2. Paper Boat Collection Boutique: Organized into accessible BOATS and TRAILS tabs with a live moonlit-water canvas preview reusing the in-game boat and wake renderer, lifetime moon fragment total (non-spendable threshold model), and four explicit states (LOCKED, AVAILABLE, UNLOCKED, EQUIPPED) with subtle golden unlock celebrations. 3. Moon Journal: Local-storage scrapbook tracking lifetime distance, total moon fragments, Standard and Relaxed personal bests separately, journeys completed, 4 destination discoveries with progress bar, cosmetic collection counts, and 7 illustrated achievements. 4. Accessibility (Persisted in Settings): Reduced Motion, Screen Effects toggle, Small/Medium/Large UI Text Size, High-Contrast UI mode preserving the pastel world, non-color-only labels and lantern spark icons, full keyboard Tab/Escape navigation with visible focus rings, Low/Normal/High steering sensitivity, optional Left/Right touch steering alongside Drag-to-Steer, independent Music & SFX mutes with visual cues for all events, and optional Relaxed Mode with separate personal-best records. 5. In-Game HUD, Pause & Game-Over: Minimal top HUD with distance, score, fragments + streak badge, distinct lit/dimmed lantern sparks, Wind Rush & Relaxed indicators, Pause button, and gentle toasts; Pause with Resume/Restart/Settings/Home; 'Your journey has paused.' Game-Over showing final score, distance, lifetime progress, newly earned rewards/achievements, instant 'Play Again', 'Home', and plain-text 'Share Result'.",
+      "summary": "Storybook overlays, Moon Journal, Paper Boat Collection boutique, and comprehensive Accessibility settings."
+    },
+    {
+      "title": "Technical & Performance Architecture",
+      "content": "Pure 2D HTML5 Canvas gameplay with crisp HTML/CSS translucent overlays. Uses a single clean requestAnimationFrame loop with clamped delta-time movement, pooled particle buffers (fireflies, petals, wakes, sparkles) to prevent GC churn or memory leaks, DPR-capped crisp canvas scaling, touch-action: none to prevent mobile scrolling, and graceful canvas fallback if any image is still loading. Zero 3D dependencies or heavy external libraries.",
+      "summary": "Lightweight 2D Canvas rendering with delta-time physics and pooled particles."
+    }
+  ]
+}
