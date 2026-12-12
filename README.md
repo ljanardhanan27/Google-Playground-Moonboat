@@ -1,32 +1,33 @@
-# Moonboat
+# 🌙⛵ Moonboat
 
-Guide a delicate paper boat down a winding moonlit river while collecting glowing crescent fragments across a dreamy, atmospheric journey.
+> *"Fold a tiny paper boat, catch a little starlight, and drift through four dreamy moonlit chapters."*
 
-## Overview
+A sweet, quiet little river adventure built for [Google Playground](https://playground.google/game/6437967471468131237?ref=your_games) by **MochiPuffPuff**. Steer a delicate paper boat down a winding moonlit stream, scoop up glowing crescent fragments, and enjoy a gentle night-time trip across four dreamy stretches of water.
 
-**Moonboat** is a single-player river-journey experience built with TypeScript and React/TSX components, pairing custom river rendering, procedural/interactive audio, touch and TV/display support, a boat shop, and a moon journal.
+## ✨ Tiny Things You'll Find On Board
 
-## Project Structure
+- **Four Dreamy River Stretches (`journeyProgression.ts`, `riverWorld.ts`):** Drift through four atmospheric stages while gathering shiny crescent fragments along the bends.
+- **Soft River Glow & Motion (`riverRenderer.ts`, `design/`):** Custom river visuals, dreamy lighting, and cozy palette tokens that keep things easy on the eyes.
+- **Sleepy Night Audio (`moonboatAudio.ts`):** Gentle river sounds and soft cues for late-night play.
+- **Boat Shop (`BoatShopModal.tsx`):** Peek into the shop for cute boat picks and little journey upgrades.
+- **Moon Journal (`MoonJournalModals.tsx`):** Flip through your journal entries and keep track of your collected crescents.
+- **Comfy Controls Everywhere (`TouchControls.tsx`, `tv.tsx`, `SettingsModal.tsx`, `accessibility.ts`):** Play with touch controls, big-screen/TV support, cozy settings, and accessibility helpers.
+
+## 🗺️ Shelf & File Map
 
 ```text
-├── assets/               # Visual, audio, and media assets
-├── design/               # Design tokens, styling, and visual system files
-├── utils/                # Shared helper utilities
-├── App.tsx               # Main application entry and state orchestration
-├── BoatShopModal.tsx     # Modal for browsing/customizing boats or upgrades
-├── MoonJournalModals.tsx # Modal views for journal entries and moon/crescent progress
-├── SettingsModal.tsx     # Game and audio/display configuration modal
-├── TouchControls.tsx     # On-screen touch controls for mobile/touch play
-├── accessibility.ts      # Accessibility helpers and settings support
-├── agent_injected.d.ts   # Type declarations for injected runtime/agent globals
-├── constants.ts          # Shared game constants and configuration values
-├── index.tsx             # React DOM mount point
-├── journeyProgression.ts # Progression logic across stages/segments of the river
-├── moonboatAudio.ts      # Sound effects and ambient audio handling
-├── playground_config.json# Playground experiment/runtime configuration
-├── riverRenderer.ts      # Canvas/rendering logic for the river and visual effects
-├── riverWorld.ts         # River world simulation, entities, and crescent fragments
-├── tsconfig.json         # TypeScript compiler configuration
-├── tv.tsx                # Large-screen / TV layout or control support
-├── utils.ts              # General utility functions
-└── THIRD_PARTY_NOTICES.md# Third-party attribution and license notices
+├── assets/               # Sprites, sounds, and cozy visual/audio bits
+├── design/               # Color tokens and visual styling
+├── utils/                # Helper spells and utilities
+├── App.tsx               # Main game loop and state flow
+├── BoatShopModal.tsx     # Boat customization & shop modal
+├── MoonJournalModals.tsx # Moon & crescent journal modals
+├── SettingsModal.tsx     # Audio, display, and game settings
+├── TouchControls.tsx     # Mobile / touch controls
+├── accessibility.ts      # Accessibility helpers
+├── constants.ts          # Tunable river and boat constants
+├── journeyProgression.ts # Four-stage river & journey progression
+├── moonboatAudio.ts      # Sound effects & ambient river audio
+├── riverRenderer.ts      # Canvas & river rendering
+├── riverWorld.ts         # River simulation & crescent fragments
+└── tv.tsx                # TV / large-display support
